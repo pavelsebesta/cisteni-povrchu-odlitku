@@ -2,7 +2,7 @@
 
 **Ing. Pavel Šebesta · Slévárna Kuřim, a.s.** · přednáška pro studenty VUT
 
-Přepis prezentace (82 slidů) do textu. Slouží jako znalostní materiál k omílání, kluznému broušení a tryskání – ke čtení, hledání nebo jako podklad pro práci s AI nástroji. Je to obsah slidů, ne záznam výkladu.
+Přepis prezentace (83 slidů) do textu. Slouží jako znalostní materiál k omílání, kluznému broušení a tryskání – ke čtení, hledání nebo jako podklad pro práci s AI nástroji. Je to obsah slidů, ne záznam výkladu.
 
 ## Jak číst
 
@@ -13,7 +13,7 @@ Přepis prezentace (82 slidů) do textu. Slouží jako znalostní materiál k om
 - Zdroje jsou uvedené u jednotlivých slidů. Čísla z cizích zdrojů si před použitím ověřte v originále; u norem platí vždy jejich aktuální znění.
 - Ekonomická data (slidy „Z druhého mozku“) jsou z let přibližně 2012–2018, ceny v Kč neodpovídají dnešku.
 
-<!-- zdroj: prezentace/index.html · zdroj_sha256: c9e4f108cb83ba723a407de7dc01b515e84d5660f7de092d31db8109059635a8 -->
+<!-- zdroj: prezentace/index.html · zdroj_sha256: e572327020ab58329f8e9eece72a22350a56c60deb20cfcf10f3d4709da4978b -->
 
 ---
 
@@ -467,11 +467,20 @@ Foto: S.A.F. Praha
 
 *Tlakovzdušné tryskače*
 
-> **Obrázek:** Technický výkres (řez) tlakovzdušné tryskací nádoby.
+> **Obrázek s animací:** Technický výkres (řez) tlakovzdušné tryskací nádoby.
 > Razítko: S.A.F. Praha, „TRYSKACÍ NÁDOBA 38 L II“, typ SAF 38 L, výkres 51-4111-el, měřítko 1:2, celková čistá váha 39 kg, datum 27.10.2003. Kóta výšky 509.
 > Uspořádání: tlaková nádoba (poz. 1) s horním víkem (poz. 2, 32–34), pod víkem kuželový uzávěr (poz. 3, 4) nasazený na svislé trubce (poz. 5, 6) uvnitř nádoby. Vlevo přívod vzduchu kolenem 3/4" s hadicovým nástavcem (poz. 16), spojka (poz. 18) a T-kus (poz. 17), odkud jde jedna větev trubkou dovnitř nádoby a druhá hadicí (poz. 13, 26, 25) dolů. Kónické dno nádoby ústí přes ventil (poz. 29, 30) do směšovacího T-kusu (poz. 7), z něj spojky (poz. 8, 10, 31) a tryskací hadice (poz. 27) ke koncovce (poz. 9, 10, 11). Boční vývod (poz. 28), štítek nádoby (poz. 15, 35, 36). Vlevo dole samostatně nožní ovládání: pedál (poz. 14) a ventil (poz. 23).
+> Animace nad výkresem ukazuje kroky z číslovaného seznamu: abrazivo (hnědě) propadá kolem spuštěného kužele; vzduch (modře) jde od přívodu svislou trubkou ke kuželu, který se zvedne do těsnění; druhá větev vede hadicí pod nádobu; zrna padají přes ventil do směšovacího T-kusu; směs (červeně) jde hadicí k trysce. Funkce některých dílů je odvozená z výkresu bez kusovníku.
 
-S.A.F. Praha
+Výkres: S.A.F. Praha, tryskací nádoba 38 l. Šipky a popis funkce doplněny.
+
+- 1 **Plnění bez tlaku** kužel je dole, abrazivo propadá kolem něj do nádoby
+- 2 **Natlakování** vzduch zvedne kužel do těsnění a zavře plnicí otvor
+- 3 **Stejný tlak** vzduch jde zároveň i pod nádobu do směšovacího T-kusu
+- 4 **Dávkování** zrna padají vlastní vahou; množství řídí ventil (30)
+- 5 **Tryskání** vzduch strhne zrna a urychlí je v trysce (11)
+
+Nad abrazivem i pod ním je stejný tlak – o výtoku rozhoduje gravitace
 
 > **Obrázek:** Detail ventilové armatury s regulátorem a manometrem na červeném tryskacím zařízení.
 
@@ -567,7 +576,21 @@ KAITAI
 
 **Lopatka**
 
-## 35. Lopatky metacích kol
+## 35. Seřízení paprsku regulačním hrdlem
+
+*Tryskače s metacími koly*
+
+> **Animace (schéma):** metací kolo se zrny abraziva. Uvnitř rotuje přidělovací kolo, kolem něj stojí regulační hrdlo s oknem, vně rotují lopatky. Zrno projde oknem hrdla na lopatku, klouže po ní ven, odlétá z konce a dopadá na zkušební plech, kde se barevně ukazuje stopa. Posuvníkem se natáčí regulační hrdlo: o stejný úhel se posune místo, kde zrna opouštějí lopatky, i směr paprsku. Zjednodušený model (rovné lopatky, bez tření a tíhy); skutečné úhly závisí na konstrukci kola.
+
+- **Přidělovací kolo** se točí s lopatkami a roztočí abrazivo
+- **Regulační hrdlo** stojí a pouští abrazivo jen svým oknem
+- Zrno klouže po lopatce ven a odlétá z jejího konce
+
+Pootočím hrdlo → posune se místo, kde abrazivo opouští lopatky, a s ním stopa na plechu
+
+Zjednodušené schéma, zpomaleno: rovné lopatky, pohyb bez tření a bez tíhy. Skutečné úhly závisí na konstrukci kola.
+
+## 36. Lopatky metacích kol
 
 *Tryskače s metacími koly*
 
@@ -577,13 +600,13 @@ KAITAI
 
 > **Obrázek:** Rovná lopatka metacího kola s rozšířeným koncem.
 
-## 36. Tryskač — foto 1
+## 37. Tryskač — foto 1
 
 *Tryskače s metacími koly*
 
 > **Obrázek:** Otevřená tryskací komora s vyložením z otěruvzdorných desek.
 
-## 37. Tryskač — foto 2
+## 38. Tryskač — foto 2
 
 *Tryskače s metacími koly*
 
@@ -591,31 +614,31 @@ KAITAI
 
 > **Obrázek:** Perforované podlahové rošty tryskače, kterými propadává abrazivo se směsí.
 
-## 38. Tryskač — foto 3
+## 39. Tryskač — foto 3
 
 *Tryskače s metacími koly*
 
 > **Obrázek:** Spodní část tryskače se sběrným dopravníkem, kabeláží a hadicemi.
 
-## 39. Tryskač — foto 4
+## 40. Tryskač — foto 4
 
 *Tryskače s metacími koly*
 
 > **Obrázek:** Korečkový výtah a plošina se žebříkem na horní části tryskače v hale.
 
-## 40. Tryskač — foto 5
+## 41. Tryskač — foto 5
 
 *Tryskače s metacími koly*
 
 > **Obrázek:** Pohled zespodu na pohony metacích kol a hadice / potrubí na vnější straně tryskače.
 
-## 41. Tryskač — foto 6
+## 42. Tryskač — foto 6
 
 *Tryskače s metacími koly*
 
 > **Obrázek:** Závěsná dráha tryskače pod stropem haly se dvěma pojezdy.
 
-## 42. Rozdělení tryskačů
+## 43. Rozdělení tryskačů
 
 *Tryskače s metacími koly*
 
@@ -635,7 +658,7 @@ KAITAI
 
 **Pásový**
 
-## 43. Tryskač — C.M. 1
+## 44. Tryskač — C.M. 1
 
 *Tryskače s metacími koly*
 
@@ -643,7 +666,7 @@ KAITAI
 
 C.M.
 
-## 44. Tryskač — C.M. 2
+## 45. Tryskač — C.M. 2
 
 *Tryskače s metacími koly*
 
@@ -651,13 +674,13 @@ C.M.
 
 C.M.
 
-## 45. Tryskač — foto 7
+## 46. Tryskač — foto 7
 
 *Tryskače s metacími koly*
 
 > **Obrázek:** Modrý tryskač s bubnovou (pásovou) tryskací komorou a otevřenými dveřmi.
 
-## 46. Wheelabrator CT a DT
+## 47. Wheelabrator CT a DT
 
 *Tryskače s metacími koly*
 
@@ -669,7 +692,7 @@ Wheelabrator CT
 
 Wheelabrator DT
 
-## 47. Video 4
+## 48. Video 4
 
 *Videa · tryskače s metacími koly*
 
@@ -677,7 +700,7 @@ Wheelabrator DT
 
 Video 4 / 10 · 1:23
 
-## 48. Video 5
+## 49. Video 5
 
 *Videa · tryskače s metacími koly*
 
@@ -685,7 +708,7 @@ Video 4 / 10 · 1:23
 
 Video 5 / 10 · 0:39
 
-## 49. Video 6
+## 50. Video 6
 
 *Videa · tryskače s metacími koly*
 
@@ -693,7 +716,7 @@ Video 5 / 10 · 0:39
 
 Video 6 / 10 · 3:55
 
-## 50. Tryskač — foto 8
+## 51. Tryskač — foto 8
 
 *Tryskače s metacími koly*
 
@@ -701,7 +724,7 @@ Video 6 / 10 · 3:55
 
 > **Obrázek:** Nekonečný pás pásového tryskače sestavený z článků (3D model).
 
-## 51. Tryskač — foto 9
+## 52. Tryskač — foto 9
 
 *Tryskače s metacími koly*
 
@@ -709,7 +732,7 @@ Video 6 / 10 · 3:55
 
 > **Obrázek:** Pásový tryskač v provozu se šikmým vynášecím dopravníkem.
 
-## 52. Tryskač — foto 10
+## 53. Tryskač — foto 10
 
 *Tryskače s metacími koly*
 
@@ -719,7 +742,7 @@ Video 6 / 10 · 3:55
 
 > **Obrázek:** Kruhové odlitky na drátěném (pletivovém) pásu průběžného tryskače.
 
-## 53. Závěsný tryskač
+## 54. Závěsný tryskač
 
 *Tryskače s metacími koly*
 
@@ -727,7 +750,7 @@ Video 6 / 10 · 3:55
 
 > **Obrázek:** Půdorysný výkres závěsné dráhy tryskače: smyčka dráhy s kruhy znázorňujícími závěsy s díly, vpravo komora s metacími jednotkami.
 
-## 54. Závěsný tryskač — 2
+## 55. Závěsný tryskač — 2
 
 *Tryskače s metacími koly*
 
@@ -735,19 +758,19 @@ Video 6 / 10 · 3:55
 
 > **Obrázek:** Závěsný komorový tryskač s otevřenými dveřmi, závěsnou dráhou a ovládací skříní.
 
-## 55. Závěsný tryskač — 3
+## 56. Závěsný tryskač — 3
 
 *Tryskače s metacími koly*
 
 > **Obrázek:** Závěsný tryskač s velkou komorou a zavěšenou nádobou (násypkou) před vstupem.
 
-## 56. Tryskač — foto 11
+## 57. Tryskač — foto 11
 
 *Tryskače s metacími koly*
 
 > **Obrázek:** Červený bubnový tryskač s vyklápěcím zakládacím zařízením.
 
-## 57. Video 7
+## 58. Video 7
 
 *Videa · tryskače s metacími koly*
 
@@ -755,7 +778,7 @@ Video 6 / 10 · 3:55
 
 Video 7 / 10 · 3:59
 
-## 58. Video 8
+## 59. Video 8
 
 *Videa · tryskače s metacími koly*
 
@@ -763,7 +786,7 @@ Video 7 / 10 · 3:59
 
 Video 8 / 10 · 1:48
 
-## 59. Kudy materiál teče
+## 60. Kudy materiál teče
 
 *Separace tryskacího prostředku*
 
@@ -785,7 +808,7 @@ Video 8 / 10 · 1:48
 
 > **Obrázek:** Metací kolo, ze kterého vylétá proud kovového granulátu v podobě kužele dolů.
 
-## 60. Separace — schéma
+## 61. Separace — schéma
 
 *Separace tryskacího prostředku*
 
@@ -799,13 +822,13 @@ Video 8 / 10 · 1:48
 
 > **Obrázek:** Makrofoto separátu: drobné ostré úlomky a zbytky.
 
-## 61. Separace — 3D
+## 62. Separace — 3D
 
 *Separace tryskacího prostředku*
 
 > **Obrázek:** Prostorový řez separátorem s legendou „steel abrasive“ (ocelové abrazivo, tmavé tečky) a „foundry sand“ (slévárenský písek, hnědé tečky): nahoře šnek, pod ním klapka se závažím, dva červené magnetické bubny s magnety jen na části obvodu, dole perforované rošty; vpravo potrubí odsávání.
 
-## 62. Efektivní tryskání
+## 63. Efektivní tryskání
 
 *Efektivní tryskání*
 
@@ -831,7 +854,7 @@ Očistit povrch do požadované kvality za co nejkratší čas při minimálníc
 
 **4 Kontrola nastavení metacích kol a opotřebení lopatek**
 
-## 63. Průběžné doplňování nového abraziva
+## 64. Průběžné doplňování nového abraziva
 
 *Efektivní tryskání · krok 2*
 
@@ -847,11 +870,11 @@ Foto: Ing. Pavel Šebesta
 
 **Kontrolu pracovní směsi provádíme pomocí sítového rozboru na správně odebraném vzorku.** Kontrolujeme také upotřebený (odpadní) tryskací prostředek.
 
-## 64. Správně odebraný vzorek
+## 65. Správně odebraný vzorek
 
 *Granulometrie tryskacího prostředku*
 
-> **Obrázek:** Schéma separátoru tryskacího prostředku (boční řez, vzduchový a magnetický odlučovač) – podrobný popis u slidu 60.
+> **Obrázek:** Schéma separátoru tryskacího prostředku (boční řez, vzduchový a magnetický odlučovač) – podrobný popis u slidu 61.
 
 - Vzorek prošlý separací
 
@@ -859,7 +882,7 @@ Odebírá se v místě odsávané clony, všechny frakce!
 
 > **Obrázek:** Rovnoměrná clona padajícího abraziva v separátoru.
 
-## 65. Sítový rozbor
+## 66. Sítový rozbor
 
 *Granulometrie tryskacího prostředku*
 
@@ -882,7 +905,7 @@ Odebírá se v místě odsávané clony, všechny frakce!
 
 > **Obrázek:** Laboratorní sítovací přístroj se sloupcem sít nad sebou.
 
-## 66. Sítový rozbor
+## 67. Sítový rozbor
 
 *Granulometrie tryskacího prostředku*
 
@@ -895,7 +918,7 @@ Odebírá se v místě odsávané clony, všechny frakce!
 
 *Poznámka k přepisu: hodnocení palcem nahoru je součástí slidu.*
 
-## 67. Sítový rozbor
+## 68. Sítový rozbor
 
 *Granulometrie tryskacího prostředku*
 
@@ -908,7 +931,7 @@ Odebírá se v místě odsávané clony, všechny frakce!
 
 *Poznámka k přepisu: hodnocení palcem dolů je součástí slidu.*
 
-## 68. Sítový rozbor
+## 69. Sítový rozbor
 
 *Granulometrie tryskacího prostředku*
 
@@ -921,7 +944,7 @@ Odebírá se v místě odsávané clony, všechny frakce!
 
 *Poznámka k přepisu: hodnocení palcem dolů je součástí slidu.*
 
-## 69. Sítový rozbor
+## 70. Sítový rozbor
 
 *Granulometrie tryskacího prostředku*
 
@@ -934,11 +957,11 @@ Odebírá se v místě odsávané clony, všechny frakce!
 
 *Poznámka k přepisu: hodnocení palcem dolů je součástí slidu.*
 
-## 70. Čištění a kontrola funkce separace
+## 71. Čištění a kontrola funkce separace
 
 *Efektivní tryskání · krok 3*
 
-> **Obrázek:** Schéma separátoru tryskacího prostředku (boční řez, vzduchový a magnetický odlučovač) – podrobný popis u slidu 60.
+> **Obrázek:** Schéma separátoru tryskacího prostředku (boční řez, vzduchový a magnetický odlučovač) – podrobný popis u slidu 61.
 
 - Rozhrnutí pracovní směsi
 - Celistvost vzduchové clony
@@ -947,7 +970,7 @@ Odebírá se v místě odsávané clony, všechny frakce!
 - Sítový rozbor pracovní směsi
 - Sítový rozbor separátu
 
-## 71. Kontrola metacích kol · 1) Technický stav
+## 72. Kontrola metacích kol · 1) Technický stav
 
 *Efektivní tryskání · krok 4*
 
@@ -973,7 +996,7 @@ Příliš mnoho hrubých podílů
 
 *Poznámka k přepisu: u třetího obrázku opotřebení se popis v podkladu výrobce liší („too fine abrasive“ – příliš jemné abrazivo).*
 
-## 72. Kontrola metacích kol · 2) Nastavení
+## 73. Kontrola metacích kol · 2) Nastavení
 
 *Efektivní tryskání · krok 4*
 
@@ -1005,7 +1028,7 @@ Prostřední metačka
 
 Spodní metačka
 
-## 73. Kontrola metacích kol · 3) Využití
+## 74. Kontrola metacích kol · 3) Využití
 
 *Efektivní tryskání · krok 4*
 
@@ -1043,7 +1066,7 @@ Spodní metačka
 
 Zatížení naprázdno Pracovní zatížení (Is − I0) Nevyužito do Imax
 
-## 74. Kontrola metacích kol · 3) Využití – výpočet
+## 75. Kontrola metacích kol · 3) Využití – výpočet
 
 *Efektivní tryskání · krok 4*
 
@@ -1070,7 +1093,7 @@ Zatížení naprázdno Pracovní zatížení (Is − I0) Nevyužito do Imax
 
 I zde je nutno hledat problém
 
-## 75. Video 9
+## 76. Video 9
 
 *Videa*
 
@@ -1078,7 +1101,7 @@ I zde je nutno hledat problém
 
 Video 9 / 10 · 4:58
 
-## 76. Video 10
+## 77. Video 10
 
 *Videa*
 
@@ -1086,13 +1109,13 @@ Video 9 / 10 · 4:58
 
 Video 10 / 10 · 4:51
 
-## 77. Výrobci zařízení
+## 78. Výrobci zařízení
 
 *Závěr*
 
 **Loga výrobců:** Rösler, Wheelabrator, GF, Agtos, Stem Slovakia, Spolmont, Oteco, Gostol TST, Staněk, DISA, S.A.F. Praha, Schlick, Škoda, Rump Strahlanlagen
 
-## 78. Kde utíkají peníze
+## 79. Kde utíkají peníze
 
 *Z druhého mozku*
 
@@ -1110,7 +1133,7 @@ Tryskání 17 sledovaných litinových odlitků stálo od 0,21 do 3,72 Kč/kg
 
 Zdroj: Projekt XV Odborné komise ekonomické ČSS, 2015. Neúplné vlastní náklady, data z let kolem 2012–2014.
 
-## 79. Jak poznat, že tryskač plýtvá
+## 80. Jak poznat, že tryskač plýtvá
 
 *Z druhého mozku*
 
@@ -1144,7 +1167,7 @@ Využití v = pracovní proud / maximální proud motoru, bez odečtu chodu napr
 
 Zdroj: Ing. Josef Obrtlík (JMA Hodonín): Posuzování efektivnosti práce tryskacího zařízení, 2015.
 
-## 80. O víc než třetinu méně abraziva
+## 81. O víc než třetinu méně abraziva
 
 *Z druhého mozku · příběh z praxe*
 
@@ -1178,7 +1201,7 @@ Hodnotit jen spotřebu nestačí: svádí to k tryskání „bez abraziva“.
 
 Zdroj: Obrtlík, J.: Využití poznatků o tryskání z Ekonomických projektů ve slévárně VAG s.r.o. Hodonín. 55. slévárenské dny, 2018, s. 59–67.
 
-## 81. Písek žere lopatky
+## 82. Písek žere lopatky
 
 *Z druhého mozku · proč hlídat separaci*
 
@@ -1203,7 +1226,7 @@ Zdroj: Obrtlík, J.: Využití poznatků o tryskání z Ekonomických projektů 
 
 Zdroj: experiment zahraničního výrobce abraziva (osobní sdělení firmy SAND TEAM, 2018); převzato z: Obrtlík, J., 55. slévárenské dny, 2018.
 
-## 82. Kratší tryskání díky lidem i technice
+## 83. Kratší tryskání díky lidem i technice
 
 *Z druhého mozku · příběh z praxe*
 
